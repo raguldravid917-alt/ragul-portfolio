@@ -1,0 +1,119 @@
+:root {
+  --bg: #020617;
+  --text: #e5e7eb;
+  --primary: #38bdf8;
+}
+
+body.light {
+  --bg: #f8fafc;
+  --text: #020617;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI', sans-serif;
+  transition: 0.3s;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  position: sticky;
+  top: 0;
+  background: var(--bg);
+}
+
+nav a, nav button {
+  margin-left: 15px;
+  background: none;
+  border: none;
+  color: var(--text);
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.hero {
+  min-height: 90vh;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero span {
+  color: var(--primary);
+}
+
+.btn {
+  padding: 10px 25px;
+  background: var(--primary);
+  color: #020617;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.btn.outline {
+  background: transparent;
+  border: 1px solid var(--primary);
+  color: var(--primary);
+}
+
+.hero-buttons {
+  margin: 20px;
+}
+
+.socials a {
+  font-size: 28px;
+  margin: 10px;
+  color: var(--primary);
+}
+
+section {
+  padding: 80px 60px;
+}
+
+.skill {
+  margin-bottom: 15px;
+}
+
+.bar {
+  background: #1e293b;
+  height: 10px;
+  border-radius: 6px;
+}
+
+.fill {
+  background: var(--primary);
+  height: 10px;
+}
+
+.html { width: 90%; }
+.js { width: 85%; }
+.react { width: 80%; }
+.node { width: 75%; }
+.mongo { width: 70%; }
+
+.project-card {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Scroll Animation */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.8s;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+}
